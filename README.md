@@ -58,6 +58,8 @@ move_files.py - Copies specified files from source to destination directory. Wro
 
 numberfy.py - Saw a challenge on Instagram and had to attempt it. Given a string like 'five thousand eighty three' converts to '5,083'.
 
+photocrypt.py - Uses my encryption scheme from the 'collections' file. Takes a photo and adds an encrypted message to it and also decrypts and reads message!
+
 stars.py - Just makes a night sky, inspired by @tiny_star_field on Twitter.
 
 subnet.py - Given an IP address, calculates the address in binary, the netmask, and the number of hosts.
